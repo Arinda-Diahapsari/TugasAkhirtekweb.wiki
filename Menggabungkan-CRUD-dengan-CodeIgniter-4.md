@@ -3,7 +3,7 @@ Membuat Aplikasi CRUD(Create, Read, Update dan Delete) aplikasi ini merupakan be
 ![image](https://user-images.githubusercontent.com/62322498/87779577-311e4a00-c857-11ea-9fbc-f0347bc0a4c4.png)
 
 
-# Setelah itu, buatlah file dengan nama UserModel.php pada folder model yang berfungsi untuk memanggil data dengan menggunakan public function seperti script code dibawah ini:
+ Setelah itu, buatlah file dengan nama UserModel.php pada folder model yang berfungsi untuk memanggil data dengan menggunakan public function seperti script code dibawah ini:
 
 ![image](https://user-images.githubusercontent.com/62322498/87779204-a2113200-c856-11ea-961b-b9a9a6e6a915.png)
 
@@ -16,7 +16,7 @@ Membuat Aplikasi CRUD(Create, Read, Update dan Delete) aplikasi ini merupakan be
 
 ![image](https://user-images.githubusercontent.com/62322498/87779298-ca992c00-c856-11ea-8dd9-62ee41db0920.png)
 
-# Buatlah file user_view.php pada folder views
+ Buatlah file user_view.php pada folder views
 
 ![image](https://user-images.githubusercontent.com/62322498/87779342-d7b61b00-c856-11ea-8428-eed80e8e444e.png)
 
