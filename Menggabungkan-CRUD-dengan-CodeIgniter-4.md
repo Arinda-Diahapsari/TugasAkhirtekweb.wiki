@@ -9,7 +9,7 @@ Membuat Aplikasi CRUD(Create, Read, Update dan Delete) aplikasi ini merupakan be
 
 
 
-# Kemudian  buat lah file dengan nama user.php pada folder Controllers, File user.php berfungsi untuk menampilkan data yang sudah dibuat sesuai dengan fungsinya masing-masing seperti fungsi delete digunakan untuk menghapus data, dll.
+ Kemudian  buat lah file dengan nama user.php pada folder Controllers, File user.php berfungsi untuk menampilkan data yang sudah dibuat sesuai dengan fungsinya masing-masing seperti fungsi delete digunakan untuk menghapus data, dll.
 
 ![image](https://user-images.githubusercontent.com/62322498/87779252-b3f2d500-c856-11ea-8d8b-1eeed7eacfc6.png)
 
